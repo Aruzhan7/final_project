@@ -34,7 +34,7 @@ class ProductDetailsScreen extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // 🖼 Product Image
+              // Product Image
               Center(
                 child: Image.asset(
                   product.imageUrl,
@@ -45,7 +45,7 @@ class ProductDetailsScreen extends StatelessWidget {
 
               const SizedBox(height: 24),
 
-              // 🏷 Product Name
+              // Product Name
               Text(
                 product.name,
                 style: AppTextStyle.withColor(
@@ -56,7 +56,7 @@ class ProductDetailsScreen extends StatelessWidget {
 
               const SizedBox(height: 12),
 
-              // 📝 Product Description
+              //  Product Description
               Text(
                 product.description,
                 style: AppTextStyle.withColor(
